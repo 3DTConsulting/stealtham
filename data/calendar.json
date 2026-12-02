@@ -7,16 +7,6 @@
   "note": "Montants et dates susceptibles d'évoluer ; émissions vertes et syndications annoncées peu avant.",
   "events": [
    {
-    "date": "2026-12-01",
-    "instrument": "Bobl",
-    "instrument_en": "Bobl",
-    "detail": "réouverture, coupon 2,90 %, échéance 08/10/2031",
-    "detail_en": "reopening, 2.90% coupon, maturity 08/10/2031",
-    "short": false,
-    "isin": "DE000BU25075",
-    "volume": "4,5 Md€"
-   },
-   {
     "date": "2026-12-07",
     "instrument": "Bubill",
     "instrument_en": "Bubill",
@@ -42,7 +32,7 @@
  },
  "FR": {
   "country": "FR",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "AFT, règles du calendrier indicatif",
   "url": "https://eco3min.fr/calendrier-adjudications-aft/",
   "note": "Dates calculées selon le rythme publié par l'AFT (BTF le lundi, OAT long terme le 1er jeudi, moyen terme et indexées le 3e jeudi) ; à confirmer par les annonces de l'AFT.",
@@ -265,14 +255,6 @@
   "url": "https://boe.es/boe/dias/2026/01/14/pdfs/BOE-A-2026-830.pdf",
   "note": "Calendrier des Letras et des Bonos y Obligaciones publié au BOE ; lignes des Bonos annoncées par le Tesoro avant chaque adjudication.",
   "events": [
-   {
-    "date": "2026-12-01",
-    "instrument": "Letras",
-    "detail": "6 mois (04/06/2027) et 12 mois (10/12/2027) ; émission le 04/12",
-    "short": true,
-    "instrument_en": "Letras",
-    "detail_en": "6 months (04/06/2027) and 12 months (10/12/2027); issue on 04/12"
-   },
    {
     "date": "2026-12-09",
     "instrument": "Letras",
