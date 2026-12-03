@@ -7346,5 +7346,216 @@
     "price": 97.05
    }
   ]
+ },
+ "DE-2026-12-03": {
+  "country": "DE",
+  "date": "2026-12-03",
+  "kind": "isin",
+  "source": "Bundesbank, prix de référence",
+  "lines": [
+   {
+    "isin": "DE000BU22072",
+    "label": "BKO 2 10/12/26",
+    "maturity": "2026-12-10",
+    "price": 99.996,
+    "yield": 2.468119
+   },
+   {
+    "isin": "DE0001102416",
+    "label": "DBR 0,25 15/02/27",
+    "maturity": "2027-02-15",
+    "price": 99.527,
+    "yield": 2.753885
+   },
+   {
+    "isin": "DE000BU22080",
+    "label": "BKO 2,2 11/03/27",
+    "maturity": "2027-03-11",
+    "price": 99.844,
+    "yield": 2.793402
+   },
+   {
+    "isin": "DE0001141851",
+    "label": "OBL 0 16/04/27",
+    "maturity": "2027-04-16",
+    "price": 99.016,
+    "yield": 2.815355
+   },
+   {
+    "isin": "DE000BU22098",
+    "label": "BKO 1,7 10/06/27",
+    "maturity": "2027-06-10",
+    "price": 99.401,
+    "yield": 2.895307
+   },
+   {
+    "isin": "DE0001135044",
+    "label": "DBR 6,5 04/07/27",
+    "maturity": "2027-07-04",
+    "price": 101.989,
+    "yield": 2.906489
+   },
+   {
+    "isin": "DE0001102424",
+    "label": "DBR 0,5 15/08/27",
+    "maturity": "2027-08-15",
+    "price": 98.366,
+    "yield": 2.932538
+   },
+   {
+    "isin": "DE000BU22106",
+    "label": "BKO 1,9 16/09/27",
+    "maturity": "2027-09-16",
+    "price": 99.169,
+    "yield": 2.99379
+   },
+   {
+    "isin": "DE0001030740",
+    "label": "OBL 1,3 15/10/27 vert",
+    "maturity": "2027-10-15",
+    "price": 98.584,
+    "yield": 2.999732
+   },
+   {
+    "isin": "DE0001141869",
+    "label": "OBL 1,3 15/10/27",
+    "maturity": "2027-10-15",
+    "price": 98.56,
+    "yield": 3.029019
+   },
+   {
+    "isin": "DE0001102523",
+    "label": "DBR 0 15/11/27",
+    "maturity": "2027-11-15",
+    "price": 97.258,
+    "yield": 3.002824
+   },
+   {
+    "isin": "DE000BU22114",
+    "label": "BKO 2 16/12/27",
+    "maturity": "2027-12-16",
+    "price": 98.941,
+    "yield": 3.064599
+   },
+   {
+    "isin": "DE0001135069",
+    "label": "DBR 5,625 04/01/28",
+    "maturity": "2028-01-04",
+    "price": 102.7,
+    "yield": 3.032646
+   },
+   {
+    "isin": "DE0001102440",
+    "label": "DBR 0,5 15/02/28",
+    "maturity": "2028-02-15",
+    "price": 97.038,
+    "yield": 3.06798
+   }
+  ]
+ },
+ "IT-2026-12-03": {
+  "country": "IT",
+  "date": "2026-12-03",
+  "kind": "isin",
+  "source": "Borsa Italiana (MOT), dernier cours",
+  "note": "relevé après la clôture de 17 h 30",
+  "lines": [
+   {
+    "isin": "IT0005684888",
+    "label": "BOT déc. 2026",
+    "maturity": "2026-12-14",
+    "price": 99.95
+   },
+   {
+    "isin": "IT0005719536",
+    "label": "BOT déc. 2026 (S)",
+    "maturity": "2026-12-31",
+    "price": 99.836
+   },
+   {
+    "isin": "IT0005689887",
+    "label": "BOT janv. 2027",
+    "maturity": "2027-01-14",
+    "price": 99.737
+   },
+   {
+    "isin": "IT0005725236",
+    "label": "BOT janv. 2027 (S)",
+    "maturity": "2027-01-29",
+    "price": 99.64
+   },
+   {
+    "isin": "IT0005695256",
+    "label": "BOT févr. 2027",
+    "maturity": "2027-02-12",
+    "price": 99.5
+   },
+   {
+    "isin": "IT0005699340",
+    "label": "BOT mars 2027",
+    "maturity": "2027-03-12",
+    "price": 99.253
+   },
+   {
+    "isin": "IT0005733115",
+    "label": "BOT mars 2027 (S)",
+    "maturity": "2027-03-31",
+    "price": 99.106
+   },
+   {
+    "isin": "IT0005704447",
+    "label": "BOT avr. 2027",
+    "maturity": "2027-04-14",
+    "price": 99.002
+   },
+   {
+    "isin": "IT0005709289",
+    "label": "BOT mai 2027",
+    "maturity": "2027-05-14",
+    "price": 98.732
+   },
+   {
+    "isin": "IT0005787038",
+    "label": "BOT mai 2027 (S)",
+    "maturity": "2027-05-31",
+    "price": 98.558
+   },
+   {
+    "isin": "IT0005716714",
+    "label": "BOT juin 2027",
+    "maturity": "2027-06-14",
+    "price": 98.5
+   },
+   {
+    "isin": "IT0005722514",
+    "label": "BOT juil. 2027",
+    "maturity": "2027-07-14",
+    "price": 98.213
+   },
+   {
+    "isin": "IT0005729220",
+    "label": "BOT août 2027",
+    "maturity": "2027-08-13",
+    "price": 97.92
+   },
+   {
+    "isin": "IT0005730681",
+    "label": "BOT sept. 2027",
+    "maturity": "2027-09-14",
+    "price": 97.66
+   },
+   {
+    "isin": "IT0005735094",
+    "label": "BOT oct. 2027",
+    "maturity": "2027-10-14",
+    "price": 97.35
+   },
+   {
+    "isin": "IT0005744930",
+    "label": "BOT nov. 2027",
+    "maturity": "2027-11-12",
+    "price": 97.081
+   }
+  ]
  }
 }
