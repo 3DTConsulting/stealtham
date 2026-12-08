@@ -7,16 +7,6 @@
   "note": "Montants et dates susceptibles d'évoluer ; émissions vertes et syndications annoncées peu avant.",
   "events": [
    {
-    "date": "2026-12-07",
-    "instrument": "Bubill",
-    "instrument_en": "Bubill",
-    "detail": "réouverture, échéance 16/06/2027",
-    "detail_en": "reopening, maturity 16/06/2027",
-    "short": true,
-    "isin": "DE000BU0E428",
-    "volume": "2,0 Md€"
-   },
-   {
     "date": "2026-12-08",
     "instrument": "Schatz",
     "instrument_en": "Schatz",
@@ -32,20 +22,11 @@
  },
  "FR": {
   "country": "FR",
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "source": "AFT, règles du calendrier indicatif",
   "url": "https://eco3min.fr/calendrier-adjudications-aft/",
   "note": "Dates calculées selon le rythme publié par l'AFT (BTF le lundi, OAT long terme le 1er jeudi, moyen terme et indexées le 3e jeudi) ; à confirmer par les annonces de l'AFT.",
   "events": [
-   {
-    "date": "2026-12-07",
-    "instrument": "BTF",
-    "instrument_en": "BTF",
-    "detail": "adjudication hebdomadaire, lignes et montants annoncés le jeudi précédent ; règlement le 09/12",
-    "detail_en": "weekly auction, lines and amounts announced the previous Thursday; settlement on 09/12",
-    "short": true,
-    "indicative": true
-   },
    {
     "date": "2026-12-14",
     "instrument": "BTF",
@@ -215,6 +196,15 @@
     "detail": "adjudication hebdomadaire, lignes et montants annoncés le jeudi précédent ; règlement le 17/03",
     "detail_en": "weekly auction, lines and amounts announced the previous Thursday; settlement on 17/03",
     "short": true,
+    "indicative": true
+   },
+   {
+    "date": "2027-03-18",
+    "instrument": "OAT moyen terme et indexées",
+    "instrument_en": "Medium-term and inflation-linked OATs",
+    "detail": "2 à 8,5 ans, OATi et OAT€i ; règlement le 22/03",
+    "detail_en": "2 to 8.5 years, OATi and OAT€i; settlement on 22/03",
+    "short": false,
     "indicative": true
    }
   ],
