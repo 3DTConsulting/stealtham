@@ -1,15 +1,15 @@
 {
- "lastRun": "2026-12-08T04:56:13Z",
+ "lastRun": "2026-12-09T01:46:56Z",
  "note": "mis à jour : courbe DE 1 an, courbe DE 2 ans, TEC FR 1 an, TEC FR 2 ans, prix DE par ISIN, BOT italiens, calendrier FR ; échec : calendrier DE",
  "note_en": "updated: DE curve 1y, DE curve 2y, FR TEC 1y, FR TEC 2y, DE ISIN prices, Italian BOT, FR calendar; failed: DE calendar",
  "sources": {
-  "bbk_1Y": "ok, dernière valeur 2026-12-07",
-  "bbk_2Y": "ok, dernière valeur 2026-12-07",
+  "bbk_1Y": "ok, dernière valeur 2026-12-08",
+  "bbk_2Y": "ok, dernière valeur 2026-12-08",
   "tec_1Y": "ok, dernière valeur 2026-12-07",
   "tec_2Y": "ok, dernière valeur 2026-12-07",
-  "bbk_isin": "ok, 14 lignes au 2026-12-07",
-  "bot": "ok, 16 BOT au 2026-12-08",
-  "cal_DE": "échec : trop peu d'adjudications lues (1)",
+  "bbk_isin": "ok, 13 lignes au 2026-12-08",
+  "bot": "ok, 16 BOT au 2026-12-09",
+  "cal_DE": "échec : trop peu d'adjudications lues (0)",
   "cal_FR": "ok, 20 adjudications indicatives"
  }
 }
