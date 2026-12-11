@@ -221,19 +221,11 @@
  },
  "ES": {
   "country": "ES",
-  "updated": "2026-10-30",
+  "updated": "2026-12-11",
   "source": "Tesoro Público, calendriers 2026 des Letras et des Bonos y Obligaciones (BOE) et Banque d'Espagne",
   "url": "https://boe.es/boe/dias/2026/01/14/pdfs/BOE-A-2026-830.pdf",
   "note": "Calendrier des Letras et des Bonos y Obligaciones publié au BOE ; lignes des Bonos annoncées par le Tesoro avant chaque adjudication.",
   "events": [
-   {
-    "date": "2026-12-17",
-    "instrument": "Bonos y Obligaciones",
-    "detail": "lignes annoncées par le Tesoro ; émission le 22/12",
-    "short": false,
-    "instrument_en": "Bonos y Obligaciones",
-    "detail_en": "lines announced by the Tesoro; issue on 22/12"
-   },
    {
     "date": "2027-01-07",
     "instrument": "Bonos y Obligaciones",
