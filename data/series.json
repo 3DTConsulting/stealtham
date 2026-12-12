@@ -1,7 +1,7 @@
 {
  "DE-svensson": {
   "source": "Bundesbank, courbe des taux des titres fédéraux (Svensson), valeurs quotidiennes",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "tenors": {
    "1Y": [
     [
@@ -719,6 +719,10 @@
     [
      "2026-12-10",
      3.01
+    ],
+    [
+     "2026-12-11",
+     2.99
     ]
    ],
    "2Y": [
@@ -1437,13 +1441,17 @@
     [
      "2026-12-10",
      3.03
+    ],
+    [
+     "2026-12-11",
+     2.97
     ]
    ]
   }
  },
  "FR-tec": {
   "source": "Banque de France (Webstat), taux de l'échéance constante (TEC)",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "tenors": {
    "1Y": [
     [
@@ -2001,6 +2009,10 @@
     [
      "2026-12-10",
      3.315
+    ],
+    [
+     "2026-12-11",
+     3.289
     ]
    ],
    "2Y": [
@@ -2423,6 +2435,10 @@
     [
      "2026-12-10",
      3.459
+    ],
+    [
+     "2026-12-11",
+     3.412
     ]
    ]
   }
