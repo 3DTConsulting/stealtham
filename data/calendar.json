@@ -11,20 +11,11 @@
  },
  "FR": {
   "country": "FR",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "source": "AFT, règles du calendrier indicatif",
   "url": "https://eco3min.fr/calendrier-adjudications-aft/",
   "note": "Dates calculées selon le rythme publié par l'AFT (BTF le lundi, OAT long terme le 1er jeudi, moyen terme et indexées le 3e jeudi) ; à confirmer par les annonces de l'AFT.",
   "events": [
-   {
-    "date": "2026-12-14",
-    "instrument": "BTF",
-    "instrument_en": "BTF",
-    "detail": "adjudication hebdomadaire, lignes et montants annoncés le jeudi précédent ; règlement le 16/12",
-    "detail_en": "weekly auction, lines and amounts announced the previous Thursday; settlement on 16/12",
-    "short": true,
-    "indicative": true
-   },
    {
     "date": "2026-12-21",
     "instrument": "BTF",
