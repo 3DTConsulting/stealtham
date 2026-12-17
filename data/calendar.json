@@ -1,17 +1,471 @@
 {
  "DE": {
   "country": "DE",
-  "updated": "2026-12-01",
+  "updated": "2026-12-17",
   "source": "Finanzagentur, calendrier d'émission",
   "url": "https://www.deutsche-finanzagentur.de/en/federal-securities/issuances/issuance-calendar",
   "note": "Montants et dates susceptibles d'évoluer ; émissions vertes et syndications annoncées peu avant.",
-  "events": [],
+  "events": [
+   {
+    "date": "2027-01-04",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 14/04/2027",
+    "detail_en": "reopening, maturity 14/04/2027",
+    "short": true,
+    "isin": "DE000BU0E402",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-01-04",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 12/10/2027",
+    "detail_en": "reopening, maturity 12/10/2027",
+    "short": true,
+    "isin": "DE000BU0E469",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-01-05",
+    "instrument": "Schatz",
+    "instrument_en": "Schatz",
+    "detail": "réouverture, coupon 3,00 %, échéance 13/12/2028",
+    "detail_en": "reopening, 3.00% coupon, maturity 13/12/2028",
+    "short": false,
+    "isin": "DE000BU22155",
+    "volume": "6,0 Md€"
+   },
+   {
+    "date": "2027-01-06",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "nouvelle ligne, échéance 15/02/2037",
+    "detail_en": "new line, maturity 15/02/2037",
+    "short": false,
+    "isin": "DE000BU2Z080",
+    "volume": "5,5 Md€"
+   },
+   {
+    "date": "2027-01-11",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 14/07/2027",
+    "detail_en": "reopening, maturity 14/07/2027",
+    "short": true,
+    "isin": "DE000BU0E436",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-01-11",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "nouvelle ligne, échéance 11/01/2028",
+    "detail_en": "new line, maturity 11/01/2028",
+    "short": true,
+    "isin": "DE000BU0E485",
+    "volume": "5,0 Md€"
+   },
+   {
+    "date": "2027-01-12",
+    "instrument": "Bobl",
+    "instrument_en": "Bobl",
+    "detail": "nouvelle ligne, échéance 14/04/2032",
+    "detail_en": "new line, maturity 14/04/2032",
+    "short": false,
+    "isin": "DE000BU25083",
+    "volume": "5,5 Md€"
+   },
+   {
+    "date": "2027-01-13",
+    "instrument": "Bund 30 ans",
+    "instrument_en": "30-year Bund",
+    "detail": "réouverture, ligne précisée ultérieurement",
+    "detail_en": "reopening, line to be specified",
+    "short": false,
+    "volume": "1,0 Md€"
+   },
+   {
+    "date": "2027-01-13",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, coupon 2,50 %, échéance 15/08/2054",
+    "detail_en": "reopening, 2.50% coupon, maturity 15/08/2054",
+    "short": false,
+    "isin": "DE000BU2D004",
+    "volume": "1,0 Md€"
+   },
+   {
+    "date": "2027-01-13",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, coupon 2,90 %, échéance 15/08/2056",
+    "detail_en": "reopening, 2.90% coupon, maturity 15/08/2056",
+    "short": false,
+    "isin": "DE000BU2D012",
+    "volume": "1,0 Md€"
+   },
+   {
+    "date": "2027-01-18",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 16/06/2027",
+    "detail_en": "reopening, maturity 16/06/2027",
+    "short": true,
+    "isin": "DE000BU0E428",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-01-18",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "nouvelle ligne, échéance 07/12/2027",
+    "detail_en": "new line, maturity 07/12/2027",
+    "short": true,
+    "isin": "DE000BU0E493",
+    "volume": "3,0 Md€"
+   },
+   {
+    "date": "2027-01-20",
+    "instrument": "Bund 30 ans",
+    "instrument_en": "30-year Bund",
+    "detail": "réouverture, ligne précisée ultérieurement",
+    "detail_en": "reopening, line to be specified",
+    "short": false,
+    "volume": "1,0 Md€"
+   },
+   {
+    "date": "2027-01-20",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, coupon 3,40 %, échéance 15/05/2047",
+    "detail_en": "reopening, 3.40% coupon, maturity 15/05/2047",
+    "short": false,
+    "isin": "DE000BU2T000",
+    "volume": "1,5 Md€"
+   },
+   {
+    "date": "2027-01-26",
+    "instrument": "Schatz",
+    "instrument_en": "Schatz",
+    "detail": "nouvelle ligne, échéance 14/03/2029",
+    "detail_en": "new line, maturity 14/03/2029",
+    "short": false,
+    "isin": "DE000BU22163",
+    "volume": "6,0 Md€"
+   },
+   {
+    "date": "2027-01-27",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, échéance 15/02/2037",
+    "detail_en": "reopening, maturity 15/02/2037",
+    "short": false,
+    "isin": "DE000BU2Z080",
+    "volume": "5,5 Md€"
+   },
+   {
+    "date": "2027-02-01",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 12/05/2027",
+    "detail_en": "reopening, maturity 12/05/2027",
+    "short": true,
+    "isin": "DE000BU0E410",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-02-01",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 16/11/2027",
+    "detail_en": "reopening, maturity 16/11/2027",
+    "short": true,
+    "isin": "DE000BU0E477",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-02-02",
+    "instrument": "Bobl",
+    "instrument_en": "Bobl",
+    "detail": "réouverture, échéance 14/04/2032",
+    "detail_en": "reopening, maturity 14/04/2032",
+    "short": false,
+    "isin": "DE000BU25083",
+    "volume": "5,5 Md€"
+   },
+   {
+    "date": "2027-02-03",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, ligne précisée ultérieurement",
+    "detail_en": "reopening, line to be specified",
+    "short": false,
+    "volume": "1,5 Md€"
+   },
+   {
+    "date": "2027-02-03",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, coupon 3,30 %, échéance 15/11/2033",
+    "detail_en": "reopening, 3.30% coupon, maturity 15/11/2033",
+    "short": false,
+    "isin": "DE000BU27022",
+    "volume": "3,5 Md€"
+   },
+   {
+    "date": "2027-02-08",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 14/07/2027",
+    "detail_en": "reopening, maturity 14/07/2027",
+    "short": true,
+    "isin": "DE000BU0E436",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-02-08",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 11/01/2028",
+    "detail_en": "reopening, maturity 11/01/2028",
+    "short": true,
+    "isin": "DE000BU0E485",
+    "volume": "3,0 Md€"
+   },
+   {
+    "date": "2027-02-10",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "nouvelle ligne, échéance 15/08/2058",
+    "detail_en": "new line, maturity 15/08/2058",
+    "short": false,
+    "isin": "DE000BU2D020",
+    "volume": "2,5 Md€"
+   },
+   {
+    "date": "2027-02-15",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 18/08/2027",
+    "detail_en": "reopening, maturity 18/08/2027",
+    "short": true,
+    "isin": "DE000BU0E444",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-02-15",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "nouvelle ligne, échéance 15/02/2028",
+    "detail_en": "new line, maturity 15/02/2028",
+    "short": true,
+    "isin": "DE000BU0E501",
+    "volume": "5,0 Md€"
+   },
+   {
+    "date": "2027-02-16",
+    "instrument": "Schatz",
+    "instrument_en": "Schatz",
+    "detail": "réouverture, échéance 14/03/2029",
+    "detail_en": "reopening, maturity 14/03/2029",
+    "short": false,
+    "isin": "DE000BU22163",
+    "volume": "6,0 Md€"
+   },
+   {
+    "date": "2027-02-17",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, échéance 15/02/2037",
+    "detail_en": "reopening, maturity 15/02/2037",
+    "short": false,
+    "isin": "DE000BU2Z080",
+    "volume": "5,5 Md€"
+   },
+   {
+    "date": "2027-02-23",
+    "instrument": "Bobl",
+    "instrument_en": "Bobl",
+    "detail": "réouverture, échéance 14/04/2032",
+    "detail_en": "reopening, maturity 14/04/2032",
+    "short": false,
+    "isin": "DE000BU25083",
+    "volume": "5,5 Md€"
+   },
+   {
+    "date": "2027-02-24",
+    "instrument": "Bund 30 ans",
+    "instrument_en": "30-year Bund",
+    "detail": "réouverture, ligne précisée ultérieurement",
+    "detail_en": "reopening, line to be specified",
+    "short": false,
+    "volume": "1,0 Md€"
+   },
+   {
+    "date": "2027-02-24",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, coupon 2,60 %, échéance 15/05/2041",
+    "detail_en": "reopening, 2.60% coupon, maturity 15/05/2041",
+    "short": false,
+    "isin": "DE000BU2F009",
+    "volume": "1,5 Md€"
+   },
+   {
+    "date": "2027-03-01",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 16/06/2027",
+    "detail_en": "reopening, maturity 16/06/2027",
+    "short": true,
+    "isin": "DE000BU0E428",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-03-01",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 07/12/2027",
+    "detail_en": "reopening, maturity 07/12/2027",
+    "short": true,
+    "isin": "DE000BU0E493",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-03-03",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, ligne précisée ultérieurement",
+    "detail_en": "reopening, line to be specified",
+    "short": false,
+    "volume": "1,5 Md€"
+   },
+   {
+    "date": "2027-03-03",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, coupon 3,30 %, échéance 15/11/2033",
+    "detail_en": "reopening, 3.30% coupon, maturity 15/11/2033",
+    "short": false,
+    "isin": "DE000BU27022",
+    "volume": "3,5 Md€"
+   },
+   {
+    "date": "2027-03-08",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 18/08/2027",
+    "detail_en": "reopening, maturity 18/08/2027",
+    "short": true,
+    "isin": "DE000BU0E444",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-03-08",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 15/02/2028",
+    "detail_en": "reopening, maturity 15/02/2028",
+    "short": true,
+    "isin": "DE000BU0E501",
+    "volume": "3,0 Md€"
+   },
+   {
+    "date": "2027-03-09",
+    "instrument": "Schatz",
+    "instrument_en": "Schatz",
+    "detail": "réouverture, échéance 14/03/2029",
+    "detail_en": "reopening, maturity 14/03/2029",
+    "short": false,
+    "isin": "DE000BU22163",
+    "volume": "6,0 Md€"
+   },
+   {
+    "date": "2027-03-10",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, échéance 15/02/2037",
+    "detail_en": "reopening, maturity 15/02/2037",
+    "short": false,
+    "isin": "DE000BU2Z080",
+    "volume": "5,5 Md€"
+   },
+   {
+    "date": "2027-03-15",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 15/09/2027",
+    "detail_en": "reopening, maturity 15/09/2027",
+    "short": true,
+    "isin": "DE000BU0E451",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-03-15",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "nouvelle ligne, échéance 14/03/2028",
+    "detail_en": "new line, maturity 14/03/2028",
+    "short": true,
+    "isin": "DE000BU0E519",
+    "volume": "5,0 Md€"
+   },
+   {
+    "date": "2027-03-16",
+    "instrument": "Bobl",
+    "instrument_en": "Bobl",
+    "detail": "réouverture, échéance 14/04/2032",
+    "detail_en": "reopening, maturity 14/04/2032",
+    "short": false,
+    "isin": "DE000BU25083",
+    "volume": "5,5 Md€"
+   },
+   {
+    "date": "2027-03-17",
+    "instrument": "Bund 30 ans",
+    "instrument_en": "30-year Bund",
+    "detail": "réouverture, ligne précisée ultérieurement",
+    "detail_en": "reopening, line to be specified",
+    "short": false,
+    "volume": "1,0 Md€"
+   },
+   {
+    "date": "2027-03-17",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, coupon 2,90 %, échéance 15/08/2056",
+    "detail_en": "reopening, 2.90% coupon, maturity 15/08/2056",
+    "short": false,
+    "isin": "DE000BU2D012",
+    "volume": "1,5 Md€"
+   },
+   {
+    "date": "2027-03-24",
+    "instrument": "Bund 30 ans",
+    "instrument_en": "30-year Bund",
+    "detail": "réouverture, ligne précisée ultérieurement",
+    "detail_en": "reopening, line to be specified",
+    "short": false,
+    "volume": "1,0 Md€"
+   },
+   {
+    "date": "2027-03-24",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, coupon 3,40 %, échéance 15/05/2047",
+    "detail_en": "reopening, 3.40% coupon, maturity 15/05/2047",
+    "short": false,
+    "isin": "DE000BU2T000",
+    "volume": "1,5 Md€"
+   }
+  ],
   "source_en": "Finanzagentur, issuance calendar",
   "note_en": "Amounts and dates may change; green issues and syndications are announced shortly beforehand."
  },
  "FR": {
   "country": "FR",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "AFT, règles du calendrier indicatif",
   "url": "https://eco3min.fr/calendrier-adjudications-aft/",
   "note": "Dates calculées selon le rythme publié par l'AFT (BTF le lundi, OAT long terme le 1er jeudi, moyen terme et indexées le 3e jeudi) ; à confirmer par les annonces de l'AFT.",
