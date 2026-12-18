@@ -656,13 +656,134 @@
  },
  "IT": {
   "country": "IT",
-  "updated": "2026-10-30",
-  "source": "MEF, calendrier annuel des émissions (via source secondaire)",
-  "url": "https://www.rivaluta.it/investimenti/calendario-aste-btp.asp",
-  "note": "Dates programmées ; lignes confirmées par communiqué quelques jours avant.",
-  "events": [],
-  "source_en": "MEF, annual issuance calendar (via secondary source)",
-  "note_en": "Scheduled dates; lines confirmed by press release a few days before."
+  "updated": "2026-12-18",
+  "source": "MEF, calendrier des émissions 2027 publié le 17/12/2026 (via source secondaire)",
+  "url": "https://www.pmi.it/finanza/risparmio/475961/aste-bot-btp-calendario-mef.html",
+  "note": "Dates programmées ; lignes et montants confirmés par communiqué quelques jours avant. Aucune date encore fixée pour BTP Valore et BTP Italia.",
+  "events": [
+   {
+    "date": "2027-01-12",
+    "instrument": "BOT",
+    "instrument_en": "BOT",
+    "detail": "BOT annuels ; règlement le 14/01",
+    "detail_en": "Annual BOT; settlement on 14/01",
+    "short": true
+   },
+   {
+    "date": "2027-01-14",
+    "instrument": "BTP moyen-long terme",
+    "instrument_en": "Medium/long-term BTP",
+    "detail": "règlement le 18/01",
+    "detail_en": "settlement on 18/01",
+    "short": false
+   },
+   {
+    "date": "2027-01-26",
+    "instrument": "BTP Short Term et BTP€i",
+    "instrument_en": "BTP Short Term and BTP€i",
+    "detail": "règlement le 28/01",
+    "detail_en": "settlement on 28/01",
+    "short": false
+   },
+   {
+    "date": "2027-01-27",
+    "instrument": "BOT",
+    "instrument_en": "BOT",
+    "detail": "règlement le 29/01",
+    "detail_en": "settlement on 29/01",
+    "short": true
+   },
+   {
+    "date": "2027-01-28",
+    "instrument": "BTP moyen-long terme",
+    "instrument_en": "Medium/long-term BTP",
+    "detail": "règlement le 01/02",
+    "detail_en": "settlement on 01/02",
+    "short": false
+   },
+   {
+    "date": "2027-02-10",
+    "instrument": "BOT",
+    "instrument_en": "BOT",
+    "detail": "règlement le 12/02",
+    "detail_en": "settlement on 12/02",
+    "short": true
+   },
+   {
+    "date": "2027-02-11",
+    "instrument": "BTP moyen-long terme",
+    "instrument_en": "Medium/long-term BTP",
+    "detail": "règlement le 15/02",
+    "detail_en": "settlement on 15/02",
+    "short": false
+   },
+   {
+    "date": "2027-02-23",
+    "instrument": "BTP Short Term et BTP€i",
+    "instrument_en": "BTP Short Term and BTP€i",
+    "detail": "règlement le 25/02",
+    "detail_en": "settlement on 25/02",
+    "short": false
+   },
+   {
+    "date": "2027-02-24",
+    "instrument": "BOT",
+    "instrument_en": "BOT",
+    "detail": "règlement le 26/02",
+    "detail_en": "settlement on 26/02",
+    "short": true
+   },
+   {
+    "date": "2027-02-25",
+    "instrument": "BTP moyen-long terme",
+    "instrument_en": "Medium/long-term BTP",
+    "detail": "règlement le 01/03",
+    "detail_en": "settlement on 01/03",
+    "short": false
+   },
+   {
+    "date": "2027-03-10",
+    "instrument": "BOT",
+    "instrument_en": "BOT",
+    "detail": "règlement le 12/03",
+    "detail_en": "settlement on 12/03",
+    "short": true
+   },
+   {
+    "date": "2027-03-11",
+    "instrument": "BTP moyen-long terme",
+    "instrument_en": "Medium/long-term BTP",
+    "detail": "règlement le 15/03",
+    "detail_en": "settlement on 15/03",
+    "short": false
+   },
+   {
+    "date": "2027-03-23",
+    "instrument": "BTP Short Term et BTP€i",
+    "instrument_en": "BTP Short Term and BTP€i",
+    "detail": "règlement le 25/03",
+    "detail_en": "settlement on 25/03",
+    "short": false
+   },
+   {
+    "date": "2027-03-24",
+    "instrument": "BOT",
+    "instrument_en": "BOT",
+    "detail": "règlement le 31/03 (après Pâques)",
+    "detail_en": "settlement on 31/03 (after Easter)",
+    "short": true
+   },
+   {
+    "date": "2027-03-25",
+    "instrument": "BTP moyen-long terme",
+    "instrument_en": "Medium/long-term BTP",
+    "detail": "règlement le 01/04",
+    "detail_en": "settlement on 01/04",
+    "short": false
+   }
+  ],
+  "source_en": "MEF, 2027 issuance calendar published on 17/12/2026 (via secondary source)",
+  "note_en": "Scheduled dates; lines and amounts confirmed by press release a few days before. No date set yet for BTP Valore and BTP Italia."
  },
  "ES": {
   "country": "ES",
