@@ -1,7 +1,7 @@
 {
  "DE": {
   "country": "DE",
-  "updated": "2026-12-25",
+  "updated": "2026-12-29",
   "source": "Finanzagentur, calendrier d'émission",
   "url": "https://www.deutsche-finanzagentur.de/en/federal-securities/issuances/issuance-calendar",
   "note": "Montants et dates susceptibles d'évoluer ; émissions vertes et syndications annoncées peu avant.",
@@ -478,6 +478,55 @@
     "short": false,
     "isin": "DE000BU2Z080",
     "volume": "5,5 Md€"
+   },
+   {
+    "date": "2027-04-05",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 14/07/2027",
+    "detail_en": "reopening, maturity 14/07/2027",
+    "short": true,
+    "isin": "DE000BU0E436",
+    "volume": "2,0 Md€"
+   },
+   {
+    "date": "2027-04-05",
+    "instrument": "Bubill",
+    "instrument_en": "Bubill",
+    "detail": "réouverture, échéance 11/01/2028",
+    "detail_en": "reopening, maturity 11/01/2028",
+    "short": true,
+    "isin": "DE000BU0E485",
+    "volume": "3,0 Md€"
+   },
+   {
+    "date": "2027-04-06",
+    "instrument": "Bobl",
+    "instrument_en": "Bobl",
+    "detail": "réouverture, échéance 14/04/2032",
+    "detail_en": "reopening, maturity 14/04/2032",
+    "short": false,
+    "isin": "DE000BU25083",
+    "volume": "5,0 Md€"
+   },
+   {
+    "date": "2027-04-07",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, ligne précisée ultérieurement",
+    "detail_en": "reopening, line to be specified",
+    "short": false,
+    "volume": "1,5 Md€"
+   },
+   {
+    "date": "2027-04-07",
+    "instrument": "Bund",
+    "instrument_en": "Bund",
+    "detail": "réouverture, coupon 3,30 %, échéance 15/11/2033",
+    "detail_en": "reopening, 3.30% coupon, maturity 15/11/2033",
+    "short": false,
+    "isin": "DE000BU27022",
+    "volume": "3,5 Md€"
    }
   ],
   "source_en": "Finanzagentur, issuance calendar",
@@ -485,20 +534,11 @@
  },
  "FR": {
   "country": "FR",
-  "updated": "2026-12-25",
+  "updated": "2026-12-29",
   "source": "AFT, règles du calendrier indicatif",
   "url": "https://eco3min.fr/calendrier-adjudications-aft/",
   "note": "Dates calculées selon le rythme publié par l'AFT (BTF le lundi, OAT long terme le 1er jeudi, moyen terme et indexées le 3e jeudi) ; à confirmer par les annonces de l'AFT.",
   "events": [
-   {
-    "date": "2026-12-28",
-    "instrument": "BTF",
-    "instrument_en": "BTF",
-    "detail": "adjudication hebdomadaire, lignes et montants annoncés le jeudi précédent ; règlement le 30/12",
-    "detail_en": "weekly auction, lines and amounts announced the previous Thursday; settlement on 30/12",
-    "short": true,
-    "indicative": true
-   },
    {
     "date": "2027-01-04",
     "instrument": "BTF",
@@ -677,6 +717,15 @@
     "detail": "plus de 8,5 ans ; règlement le 05/04",
     "detail_en": "over 8.5 years; settlement on 05/04",
     "short": false,
+    "indicative": true
+   },
+   {
+    "date": "2027-04-05",
+    "instrument": "BTF",
+    "instrument_en": "BTF",
+    "detail": "adjudication hebdomadaire, lignes et montants annoncés le jeudi précédent ; règlement le 07/04",
+    "detail_en": "weekly auction, lines and amounts announced the previous Thursday; settlement on 07/04",
+    "short": true,
     "indicative": true
    }
   ],
